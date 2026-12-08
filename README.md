@@ -6,3 +6,5 @@
   - Planned desktop applications for macOS, Windows, and Linux.
 - **Status**
   - Initial public product entry. Open-source scope, downloads, and release dates have not yet been published.
+
+[Contributing guidelines](CONTRIBUTING.md)
